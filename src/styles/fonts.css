@@ -1,0 +1,98 @@
+@font-face {
+  font-family: 'Aileron Regular';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron Regular'),
+    url('../assets/fonts/Aileron-Regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Aileron Thin';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron Thin'),
+    url('../assets/fonts/Aileron-Thin.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Aileron Light';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron Light'),
+    url('../assets/fonts/Aileron-Light.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Aileron Black';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron Black'),
+    url('../assets/fonts/Aileron-Black.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Aileron Heavy';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron Heavy'),
+    url('../assets/fonts/Aileron-Heavy.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Aileron Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron Bold'),
+    url('../assets/fonts/Aileron-Bold.woff') format('woff');
+}
+@font-face {
+  font-family: 'Aileron SemiBold';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Aileron SemiBold'),
+    url('../assets/fonts/Aileron-SemiBold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Wremena Regular';
+  src: url('../assets/fonts/wremena.regular-webfont.woff2') format('woff2'),
+    url('../assets/fonts/wremena.regular-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Wremena Light';
+  src: url('../assets/fonts/wremena.light-webfont.woff2') format('woff2'),
+    url('../assets/fonts/wremena.light-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.wremena-regular {
+  font-family: 'Wremena Regular';
+}
+.wremena-light {
+  font-family: 'Wremena light';
+}
+
+.aileron-regular {
+  font-family: 'Aileron Regular';
+}
+.aileron-light {
+  font-family: 'Aileron Light';
+}
+.aileron-thin {
+  font-family: 'Aileron Thin';
+}
+.aileron-black {
+  font-family: 'Aileron Black';
+}
+.aileron-heavy {
+  font-family: 'Aileron Heavy';
+}
+.aileron-bold {
+  font-family: 'Aileron Bold';
+}
+.aileron-semibold {
+  font-family: 'Aileron Semibold';
+}
